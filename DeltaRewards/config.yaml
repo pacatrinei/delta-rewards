@@ -1,0 +1,39 @@
+# ----- Mode -----
+mode: "live"              # "sim" or "live"
+trade_mode: "dry_run"     # "dry_run" or "real"
+
+# ----- Markets & runtime -----
+markets:
+  - "HAMMERS_vs_JACKS_ML"
+  - "WOLVES_vs_PUMAS_ML"
+
+runtime_seconds: 300
+tick_interval_sec: 0.5
+
+# ----- Quoting -----
+spread_target_bps: 200
+quote_size_shares: 150
+refresh_interval_sec: 2.0
+
+# Inventory
+max_inventory_per_market: 500
+rebalance_bias_bps: 10
+
+# ----- Reward estimation -----
+reward_pool_usdc: 3000
+max_spread_allowed: 0.04
+min_shares_eligible: 100
+
+# ----- Simulator (for mode: sim) -----
+simulator:
+  base_mid: 0.50
+  mid_vol_bps: 8
+  base_halfspread: 0.010
+  liquidity: 0.6
+  fill_intensity: 0.35
+
+# ----- LIVE API settings -----
+live:
+  limit_markets: 20         # cap how many you simulate at once
+  filter_keywords: []       # or ["nba", "nfl", "sports"] later
+
